@@ -6,3 +6,9 @@ class User6Model(models.Model):
     topshirilgan_shaxs = models.CharField(max_length=100)
     muddat_sanasi = models.DateField()
     muhimlik_darajasi = models.CharField(max_length=20)
+
+def __str__(self):
+    return self.vazifa_nomi
+
+class Meta:
+    db_table = "User6Model"

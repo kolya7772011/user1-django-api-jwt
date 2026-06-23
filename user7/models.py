@@ -6,3 +6,8 @@ class User7Model(models.Model):
     joylashuv = models.CharField(max_length=200)
     maksimal_ishtirokchilar = models.IntegerField()
     chipta_narxi = models.DecimalField(max_digits=10, decimal_places=2)
+def __str__(self):
+    return self.tadbir_nomi
+
+class Meta:
+    db_table = "User7Model"

@@ -6,3 +6,9 @@ class AdvancedModel(models.Model):
     chegirma_foizi = models.DecimalField(max_digits=5, decimal_places=2, default=0)
     ombor_joyi = models.CharField(max_length=100)
     zaxira_miqdori = models.IntegerField(default=0)
+
+def __str__(self):
+    return self.mahsulot_kodi
+
+class Meta:
+    db_table = "AdvancedModel"

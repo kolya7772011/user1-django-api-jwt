@@ -6,3 +6,8 @@ class User9Model(models.Model):
     tolov_sanasi = models.DateTimeField(auto_now_add=True)
     tolov_holati = models.CharField(max_length=20)
     valyuta_turi = models.CharField(max_length=10)
+def __str__(self):
+    return self.tranzaksiya_id
+
+class Meta:
+    db_table = "User9Model"

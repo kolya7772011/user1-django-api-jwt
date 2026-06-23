@@ -6,3 +6,8 @@ class User5Model(models.Model):
     nashriyot_nomi = models.CharField(max_length=200)
     nashr_yili = models.IntegerField()
     sahifalar_soni = models.IntegerField()
+    def __str__(self):
+        return self.isbn_raqami
+
+    class Meta:
+        db_table = "User5Model"
